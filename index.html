@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="mediaqueries.css">
+    </head>
+    <body>
+        <nav id="desktop-nav">
+            <div class="logo">Elizaveta Abdukhalik-Zade</div>
+            <div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <nav id="hamburger-nav">
+            <div class="logo">Elizaveta Abdukhalik-Zade</div>
+            <div class="hamburger-menu">
+                <div class="hamburger-icon" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="menu-links">
+                    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                    <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+                    <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+                </div>
+            </div>
+        </nav>
+        <section id="profile">
+            <div class="section__pic-container">
+                <img src="./assets/profile-pic.png" alt="Elizaveta Abdukhalik-Zade profile picture">
+            </div>
+            <div class="section__text">
+                <p class="section__text__p1">Hi, I'm</p>
+                <h1 class="title">Elizaveta Abdukhalik-Zade</h1>
+                <p class="section__text__p2"> Recruitment and Marketing Specialist</p>
+                <div class="btn-container">
+                    <button 
+                        class="btn btn-color-2" 
+                        onclick="window.open('./assets/resume.pdf')"
+                    >
+                        Download CV
+                    </button>
+                    <button 
+                        class="btn btn-color-1" 
+                        onclick="location.href='./#contact'"
+                    >
+                        Contact Me
+                    </button>
+                </div>
+                <div id="socials-container">
+                    <img 
+                    src="./assets/linkedin.png" 
+                    alt="My LinkedIn Profile" 
+                    class="icon" 
+                    onclick="location.href='https://www.linkedin.com/in/elizaveta-abdukhalik-zade-a89450251'"
+                    />
+                    <img 
+                    src="./assets/github.png" 
+                    alt="My GitHub Profile" 
+                    class="icon" 
+                    onclick="location.href='https://www.github.com/pirate78'"
+                    />
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <p class="section__text__p1">Get To Know More</p>
+            <h1 class="title">About Me</h1>
+            <div class="section-container">
+                <div class="section__pic-container">
+                    <img 
+                        src="./assets/about-pic.png" 
+                        alt="Profile Picture" 
+                        class="about-pic"
+                    />
+                </div>
+                <div class="about-details-container">
+                    <div class="about-containers">
+                        <div class="details-container">
+                            <img 
+                                src="./assets/experience.png"
+                                alt="Experience icon"
+                                class="icon"
+                            />
+                            <h3>Experience</h3>
+                            <p>2 years in <br />Recruitment and Marketing</p>
+                        </div>
+                        <div class="details-container">
+                            <img 
+                                src="./assets/education.png"
+                                alt="Education icon"
+                                class="icon"
+                            />
+                            <h3>Education</h3>
+                            <p>BSc in Psychology <br />MSc in Work & Organizational Psychology</p>
+                        </div>
+                    </div>
+                    <div class="text-container">
+                        <p>
+                            Analytical and people-oriented psychologist with a dual specialization in organizational and clinical psychology. Experienced in recruitment marketing, talent sourcing, and labor market research, with a strong background in statistical analysis and evidence-based decision-making. I bring critical thinking, integrity, and empathy to drive organizational growth and improve employee well-being.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <img 
+                src="./assets/arrow.png"
+                alt="Arrow icon"
+                class="icon arrow"
+                onclick="location.href='./#skills'"
+            />
+        </section>
+        <section id="skills">
+            <p class="section__text__p1">Explore My</p>
+            <h1 class="title">Skills</h1>
+            <div class="experience-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <h2 class="experience-sub-title">Recruitment & Marketing</h2>
+                        <div class="article-container">
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>EB Campaigns</h3> 
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>Sourcing Candidates</h3> 
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>InDesign</h3> 
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>InCopy</h3> 
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>GA4 analysis</h3> 
+                                    <p>Very Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>LinkedIn & Indeed data</h3> 
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="details-container">
+                        <h2 class="experience-sub-title">IT & Cybersecurity</h2>
+                        <div class="article-container">
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>Bash, cmd, PoSH </h3> 
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>Penetration Testing</h3> 
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>Networking</h3> 
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>Python</h3> 
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>Vulnerability Assessment</h3> 
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img 
+                                src="./assets/checkmark.png" 
+                                alt="Experience icon" 
+                                class="icon"
+                                /> 
+                                <div>
+                                    <h3>JavaScript, CSS, HTML</h3> 
+                                    <p>Basic</p>                                </div>                        </div>
+                    </div>
+                </div>
+            </div>
+            <img 
+                src="./assets/arrow.png"
+                alt="Arrow icon"
+                class="icon arrow"
+                onclick="location.href='./#experience'"
+            />
+        </section>
+        <section id="experience">
+            <p class="section__text__p1">Browse My Previous</p>
+            <h1 class="title">Experience</h1>
+            <div class="experience-details-container">
+                <div class="about-containers">
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/project-1.png" 
+                                alt="Project 1" 
+                                class="project-img"
+                            />                        
+                        </div>
+                        <h2 class="experience-sub-title project-title">Lead Generation Intern (full-time, 7 months)</h2>
+                        <div class="btn-container">
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick="location.href='https://nl.action.jobs/'"
+                            >                                
+                                Company Link
+                            </button>
+                        </div>
+                    </div>
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/project-2.png" 
+                                alt="Project 2" 
+                                class="project-img"
+                            />                        
+                        </div>
+                        <h2 class="experience-sub-title project-title">Marketing Specialist (part-time, 10 months)</h2>
+                        <div class="btn-container">
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick="location.href='https://www.linkedin.com/company/ki-recruitment/posts/?feedView=all'"
+                            >                                
+                                Company Link
+                            </button>
+                        </div>
+                    </div>
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/project-3.png" 
+                                alt="Project 3" 
+                                class="project-img"
+                            />                        
+                        </div>
+                        <h2 class="experience-sub-title project-title">Administrative Assistant (part-time, 3 years)</h2>
+                        <div class="btn-container">
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick="location.href='https://www.inforegister.ee/en/12179458-THB-UNION-OU/'"
+                            >                                
+                                Company Link
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img 
+                src="./assets/arrow.png"
+                alt="Arrow icon"
+                class="icon arrow"
+                onclick="location.href='./#contact'"
+            />
+        </section>
+        <section id="contact">
+            <p class="section__text__p1">Get in Touch!</p>
+            <h1 class="title">Contact Me</h1>
+            <div class="contact-info-upper-container">
+                <div class="contact-info-container">
+                    <img 
+                        src="./assets/email.png" 
+                        alt="Email icon" 
+                        class="icon contact-icon email-icon" 
+                    />
+                    <p><a href="mailto:abdukhalikzadeliza@gmail.com">abdukhalikzadeliza@gmail.com</a></p>
+                </div>
+                <div class="contact-info-container">
+                    <img 
+                        src="./assets/linkedin.png" 
+                        alt="LinkedIn icon" 
+                        class="icon contact-icon" 
+                    />
+                    <p><a href="https://www.linkedin.com/in/elizaveta-abdukhalik-zade-a89450251">LinkedIn Profile</a></p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <nav>
+                <div class="nav-links-container">
+                    <ul class="nav-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <p> CopyRight &#169; 2026 Elizaveta Abdukhalik Zade. All Rights Reserved.</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

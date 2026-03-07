@@ -1,1 +1,1 @@
-# html-css-js-portfolio-liza
+Hi! This is my first coding/programming project. Although it's not completely from scratch and quite simple, I am very proud of my first step into learning html, java, and css scripting. Thank you for reading this.
